@@ -27,20 +27,15 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |Metric                                  |Metric ID    |Unit             |Replicates  |
 |----------------------------------------|-------------|-----------------|------------|
-|Country(common)                         |country      |str              |1           |
-|Sampling date(common)                   |date         |YYYY/MM/DD       |1           |
-|Sampling time(common)                   |time         |HH:MM            |1           |
-|Longitude(common)                       |long         |decimal degrees  |1           |
-|Latitude(common)                        |lat          |decimal degrees  |1           |
-|Altitude(common)                        |alt          |m.a.s.l.         |1           |
+|Sampling date                  |date         |YYYY/MM/DD       |1           |
+|Sampling time                   |time         |HH:MM            |1           |
 |Water temperature                       |water_temp   |℃                |1           |
 |pH                                      |ph           |pH               |1           |
-|Conductivity                            |Eh           |μS cm-1          |1           |
+|Conductivity                            |conductivity           |μS cm-1          |1           |
 |Turbidity                               |turb         |NTU              |1           |
-|Dissolved oxygen                        |DO           |mg l-1           |1           |
-|Air CO2                                 |air_CO2      |ppm              |1           |
-|Water CO2                               |w_CO2        |mATM             |1           |
-|Rock DNA present                        |rock_DNA     |boolean          |1           |
+|Dissolved oxygen                        |do           |mg l-1           |1           |
+|Water CO2                               |w_co2        |mATM             |1           |
+|Rock DNA present                        |rdna     |boolean          |1           |
 
 
 ### 1.3.2 Microbial metrics
@@ -48,17 +43,18 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |Metric                                  |Metric ID    |Unit             |Replicates  |
 |----------------------------------------|-------------|-----------------|------------|
-|Chlorophyll-A                           |CHLA         |μg g-1           |3           |
-|Extracelullar polymeric substances      |EPS          |μgC g-1          |1           |
-|Enzyme 1: α-1,4-glucosidase             |e1_AG        |nmol g-1 h-1     |3           |
-|Enzyme 2: β-1,4-glucosidase             |e2_BG        |nmol g-1 h-1     |3           |            
-|Enzyme 3: leucine aminopeptidase        |e3_LAP       |nmol g-1 h-1     |3           |            
-|Enzyme 4: β-1,4-n-acetylglucosaminidase |e4_NAG       |nmol g-1 h-1     |3           |            
-|Enzyme 5: Acid (alkaline) phosphatase   |e5_AP        |nmol g-1 h-1     |3           |            
-|Bacterial-production                    |BP           |[ngC g-1 h-1]    |2           |
-|Water bacterial abundance               |wBA          |cells ml-1       |1           |
-|Sediment bacterial abundance            |sBA          |cells g-1        |2           |
-|Respiration                             |resp         |mg O2 g-1 h-1    |2           |
+|Chlorophyll-A                           |chla         |μg g-1           |3           |
+|Enzyme 1: α-1,4-glucosidase             |ag        |nmol g-1 h-1     |3           |
+|Enzyme 2: β-1,4-glucosidase             |bg       |nmol g-1 h-1     |3           |            
+|Enzyme 3: leucine aminopeptidase        |lap       |nmol g-1 h-1     |3           |            
+|Enzyme 4: β-1,4-n-acetylglucosaminidase |nag      |nmol g-1 h-1     |3           |            
+|Enzyme 5: Acid (alkaline) phosphatase   |ap       |nmol g-1 h-1     |3           |  
+|Bacterial-production                    |bp           |[ngC g-1 h-1]    |2           |
+|Respiration                             |respiration         |mg O2 g-1 h-1    |2           |   
+|Extracelullar polymeric substances      |eps          |μgC g-1          |1           |
+|Water bacterial abundance               |wba          |cells ml-1       |1           |
+|Sediment bacterial abundance            |sba          |cells g-1        |1           |
+
 
 
 ### 1.3.3 Biogeochemical metrics
