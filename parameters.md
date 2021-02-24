@@ -134,3 +134,6 @@ This section contains a list of all the samples-specific and glacier-specific me
 | Glacier surface area               | gl_sa        | km2             |1          |
 | Glacier coverage                | gl_cov        | %             |1 up / dn          |
 | Catchment area                | gl_a        | km2             |1 up / dn          |
+
+## Other values
+Other values are stored in the database such as EEM, 16s, taxonomy,... filenames.
