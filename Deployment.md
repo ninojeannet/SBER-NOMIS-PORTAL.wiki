@@ -19,7 +19,7 @@ cd
 
 Get the latest version of the app from GitHub.
 ```bash
-git clone https://github.com/mclement18/SBER-METALP-data-portal.git app
+git clone https://github.com/ninojeannet/SBER-NOMIS-PORTAL.git app
 ```
 
 Or if upgrading version.
