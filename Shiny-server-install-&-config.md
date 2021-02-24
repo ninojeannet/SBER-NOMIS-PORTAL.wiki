@@ -90,31 +90,28 @@ Here is the shiny configuration file used for this application
 ```bash
 # Instruct Shiny Server to run applications as the user "shiny"
 run_as shiny;
+sanitize_errors false;
+preserve_logs true;
 
-# Define a server that listens on port 3839 locally
-# And run as metalp_portal user
 server {
-  run_as metalp_portal;
+  run_as nomis_portal;
   listen 3839 127.0.0.1;
 
-  # Define a location at the base URL
   location / {
+   app_dir /home/nomis_portal/app;
 
-    # Host the shiny app
-    app_dir /home/metalp_portal/app;
-
-    # Log all Shiny output to files in this directory
-    log_dir /var/log/shiny-server;
-  }
+   log_dir /var/log/shiny-server;
+ }
 }
 
-# Define another server that listen to the port 3840
-# Serving apps in development on the private network
+
+# Define a server that listens on port 3838
 server {
   listen 3840;
 
   # Define a location at the base URL
   location / {
+
     # Host the directory of Shiny Apps stored in this directory
     site_dir /srv/shiny-server;
 
@@ -126,4 +123,5 @@ server {
     directory_index on;
   }
 }
+
 ```
