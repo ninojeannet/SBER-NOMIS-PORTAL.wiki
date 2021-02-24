@@ -1,3 +1,4 @@
 Welcome to the SBER-NOMIS-PORTAL wiki!
 
 * [Database parameters list](parameters)
+* [Database structure](files/database_structure.pdf "Database structure")
