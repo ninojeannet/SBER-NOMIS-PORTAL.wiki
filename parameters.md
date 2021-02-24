@@ -2,16 +2,12 @@
 
 # 1. Input files format
 
-## 1.1 File specification
-
-- File extension: .csv
-- Column separation: ,
-
-## 1.2 Values specifications
+## 1.1 Values specifications
 
 - Glacier: glacier unique identifier
 - Location: UP or DN
 - Patch: A,B or C
+- Replicate: 1,2,3
 
 |glacier    |location     |patch        | metric[unit]|
 |-----------|-------------|-------------|-------------|
