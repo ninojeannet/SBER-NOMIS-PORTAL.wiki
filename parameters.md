@@ -110,16 +110,35 @@ This section contains a list of all the samples-specific and glacier-specific me
 
 |metric                                |metric ID        |unit            |Replicates  |
 |--------------------------------------|-----------------|----------------|------------|
-|Randolph Glacier Inventory (version 6)|RGI v.6          |                |1           |
-|Glacier type (GLIMS)                  |GLIMSID          |ID              |1           |
-|Catchment area                        |A                |km2             |1           |
-|Glacier surface area                  |SA               |km2             |1           |
-|Glacier minimal elevation             |gl_min_el        |m               |1           |
-|Glacier maximal elevation             |gl_max_el        |m               |1           |
-|Mass balance information              |MB               |boolean         |1           |
-|Upper sampling point distance to snout|snout_dist       |km              |1           |
-|Upper to lower sampling point distance|up_dn_dist       |km              |1           |
-|Ice volume loss between upper/lower   |ΔV               |km3             |1           |
-|Debris coverage                       |DC               |boolean         |1           |
-|Waterfall before sampling point       |waterfall        |boolean         |1           |
-|Surrounding vegetation                |veg              |boolean         |1           |
+|Randolph Glacier Inventory (version 6)|rgi_v6         |                |1           |
+|Glacier type (GLIMS)                  |glims_id          |ID              |1           |
+| WGMS ID                 |wgms_id          |ID              |1           |
+| Glacier Name                 |gl_name         |string              |1           |
+| Mass balance data availability               |m_balance         |string              |1           |
+| Mass balance observations               |mb_obs        |string              |1           |
+|  Frontal variation data avail.              |fv_variation         |string              |1           |
+| Frontal variation observations               |fv_obs         |string              |1           |
+| Special event                |sp_event        |string              |1           |
+| Glacier outline data source               |data_s       |string             |1           |
+| Glacier outline time stamp               |data_ts       |string              |1           |
+| Snout position data source               |sn_data        |string              |1           |
+| Snout position time stamp               |sn_data_ts        |string             |1           |
+| DEM data source               |dem_data        |string              |1           |
+| DEM data time stamp               |dem_data_ts         |string             |1           |
+| Mass balance data source               |mb_data_s        |string              |1           |
+| Frontal variation data source               |fv_data_s         |string              |1           |
+| Special event data source               |sp_event_s         |string             |1           |
+| Snout latitude               | lat_sn        | DD             |1          |
+| Snout longitude               | lon_sn        | DD             |1           |
+| Snout elevation               | ele_sn        | m             |1           |
+| Sampling point latitude                | lat_sp        | DD             |1 up / dn          |
+| Sampling point longitude                | lon_sp        | DD             |1 up / dn          |
+| Sampling point elevation               | ele_sp        | m             |1 up / dn          |
+| Max elevation               | max_el        | m            |1 up / dn          |
+| Mean elevation               | mean_el        | m             |1 up / dn          |
+| Snout to sampling point distance               | sn_sp_dist         | m             |1 up / dn          |
+|Snout to sampling point elevation diff.               | sn_sp_ele        | m            |1 up / dn          |
+| Aspect of ablation zone               | abl_asp        | °             |1 up / dn          |
+| Glacier surface area               | gl_sa        | km2             |1          |
+| Glacier coverage                | gl_cov        | %             |1 up / dn          |
+| Catchment area                | gl_a        | km2             |1 up / dn          |
