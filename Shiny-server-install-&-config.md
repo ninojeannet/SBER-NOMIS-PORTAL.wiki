@@ -85,7 +85,7 @@ wget https://download3.rstudio.org/ubuntu-14.04/x86_64/shiny-server-1.5.14.948-a
 sudo gdebi shiny-server-1.5.14.948-amd64.deb
 ```
 ## Shiny configuration
-Here is the shiny configuration file used for this application
+Here is the shiny configuration file used for this application. Location : /etc/shiny-server/shiny-server.conf
 
 ```bash
 # Instruct Shiny Server to run applications as the user "shiny"
